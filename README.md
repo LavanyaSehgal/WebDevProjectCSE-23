@@ -1,6 +1,6 @@
 # Campus Events
 
-A MERN app for college event registration.
+A app for college event registration.
 
 ## Features
 - Sign up and log in (JWT)
